@@ -4,7 +4,7 @@ Membership & Event Management Platform for Local Clubs
 
 🔗 Live Site
 
-👉 Live URL: https://your-live-site-link.com
+👉 Live URL: https://clabspare.web.app/
 
 📌 Project Purpose
 
@@ -192,14 +192,14 @@ Firebase token verification middleware on backend
 Role-based API protection
 
 🧪 Admin Test Credentials
-Admin Email: admin@clubsphere.com
-Admin Password: Admin123
+Admin Email: you@gmail.com
+Admin Password: @Abdulmobi10
 
 📁 Repositories
 
-Client Repo: https://github.com/your-username/clubsphere-client
+Client Repo: https://github.com/Imtiaj70/ClabSphere-client 
 
-Server Repo: https://github.com/your-username/clubsphere-server
+Server Repo: https://github.com/Imtiaj70/ClabSphere-server
 
 ✅ Deployment Checklist
 
